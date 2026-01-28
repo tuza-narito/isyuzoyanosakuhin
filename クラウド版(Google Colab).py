@@ -57,7 +57,7 @@ async def chat(ctx, *, message: str):
 
     response = openai.chat.completions.create(
 
-        model="gpt-3.5-turbo",
+        model="gpt-4.1-mini",
 
         messages=user_conversations[user_id]
 
@@ -72,6 +72,7 @@ async def chat(ctx, *, message: str):
     # 応答を送信
 
     await ctx.send(assistant_message)
+
 
 
 
